@@ -1,0 +1,73 @@
+In mode: Internal_scan...
+ Design has scan chains in this mode
+ Design is scan routed
+ Post-DFT DRC enabled
+
+Information: Starting test design rule checking. (TEST-222)
+ Loading test protocol
+ ...basic checks...
+ ...basic sequential cell checks...
+ ...checking vector rules...
+ ...checking clock rules...
+ ...checking scan chain rules...
+ ...checking scan compression rules...
+ ...checking X-state rules...
+ ...checking tristate rules...
+ ...extracting scan details...
+
+-----------------------------------------------------------------
+ DRC Report
+
+ Total violations: 0
+
+-----------------------------------------------------------------
+
+
+Test Design rule checking did not find violations
+
+-----------------------------------------------------------------
+ Sequential Cell Report
+
+ 0 out of 470 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+     * 470 cells are valid scan cells
+
+Information: Test design rule checking completed. (TEST-123)
+ Running test coverage estimation...
+150304 faults were added to fault list.
+ATPG performed for stuck fault model using internal pattern source.
+----------------------------------------------------------
+#patterns     #faults     #ATPG faults  test      process
+stored     detect/active  red/au/abort  coverage  CPU time
+---------  -------------  ------------  --------  --------
+Begin deterministic ATPG: #uncollapsed_faults=146460, abort_limit=10...
+0          142004   4454         1/0/4    97.04%      1.21
+0            3611    836         5/0/8    99.44%      1.34
+0             203    590       32/0/12    99.61%      1.43
+0              28      0      437/0/13   100.00%      2.22
+
+           Pattern Summary Report
+-----------------------------------------------
+#internal patterns                           0
+-----------------------------------------------
+
+
+    Uncollapsed Stuck Fault Summary Report
+-----------------------------------------------
+fault class                     code   #faults
+------------------------------  ----  ---------
+Detected                         DT     149690
+Possibly detected                PT          0
+Undetectable                     UD        614
+ATPG untestable                  AU          0
+Not detected                     ND          0
+-----------------------------------------------
+total faults                            150304
+test coverage                           100.00%
+-----------------------------------------------
+ Information: The test coverage above may be inferior
+              than the real test coverage with customized
+              protocol and test simulation library.

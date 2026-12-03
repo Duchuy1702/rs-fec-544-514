@@ -1,0 +1,9 @@
+sim/obj_*/
+dft/logs/
+dft/out/
+dft/*.pvl
+dft/*.syn
+dft/*.mr
+dft/*.pvk
+dft/command.log
+dft/default.svf

@@ -1,0 +1,10 @@
+../rtl/rs_pkg.sv
+../rtl/gf_inv_pkg.sv
+../rtl/parity_generator.sv
+../rtl/encoder_controller.sv
+../rtl/rs_encoder.sv
+../rtl/syndrome_calculator.sv
+../rtl/bm_solver.sv
+../rtl/chien_forney.sv
+../rtl/error_correction.sv
+../rtl/rs_decoder.sv
